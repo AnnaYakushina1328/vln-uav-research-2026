@@ -1,0 +1,178 @@
+{
+  "meta": {
+    "date": "2026-12-29",
+    "seed": 2026,
+    "per_scenario": 20,
+    "total_runs": 320,
+    "environment": "synthetic 2.5D aerial city RGB with 3D waypoint coordinates, no physics; ground-truth road relation provided to spatial scoring",
+    "baseline": "red rooftop segmentation; proposed: hand-crafted relation + persistent sightings; no pretrained multimodal model"
+  },
+  "scenarios": {
+    "clear": {
+      "visual": {
+        "n": 20,
+        "success": 20,
+        "sr": 1.0,
+        "spl": 0.6762,
+        "distance_error": 2.39,
+        "path_length": 298.78,
+        "decision_ms": 0.441
+      },
+      "spatial": {
+        "n": 20,
+        "success": 20,
+        "sr": 1.0,
+        "spl": 0.6762,
+        "distance_error": 2.39,
+        "path_length": 298.78,
+        "decision_ms": 0.424
+      },
+      "memory": {
+        "n": 20,
+        "success": 20,
+        "sr": 1.0,
+        "spl": 0.6829,
+        "distance_error": 3.31,
+        "path_length": 297.66,
+        "decision_ms": 0.427
+      },
+      "full": {
+        "n": 20,
+        "success": 20,
+        "sr": 1.0,
+        "spl": 0.6829,
+        "distance_error": 3.31,
+        "path_length": 297.66,
+        "decision_ms": 0.43
+      }
+    },
+    "distractors": {
+      "visual": {
+        "n": 20,
+        "success": 6,
+        "sr": 0.3,
+        "spl": 0.2388,
+        "distance_error": 132.56,
+        "path_length": 109.73,
+        "decision_ms": 2.48
+      },
+      "spatial": {
+        "n": 20,
+        "success": 20,
+        "sr": 1.0,
+        "spl": 0.7496,
+        "distance_error": 3.85,
+        "path_length": 259.53,
+        "decision_ms": 2.54
+      },
+      "memory": {
+        "n": 20,
+        "success": 6,
+        "sr": 0.3,
+        "spl": 0.2389,
+        "distance_error": 132.61,
+        "path_length": 109.68,
+        "decision_ms": 2.441
+      },
+      "full": {
+        "n": 20,
+        "success": 20,
+        "sr": 1.0,
+        "spl": 0.7533,
+        "distance_error": 4.6,
+        "path_length": 258.64,
+        "decision_ms": 2.479
+      }
+    },
+    "occluded": {
+      "visual": {
+        "n": 20,
+        "success": 1,
+        "sr": 0.05,
+        "spl": 0.0227,
+        "distance_error": 136.3,
+        "path_length": 192.78,
+        "decision_ms": 0.423
+      },
+      "spatial": {
+        "n": 20,
+        "success": 4,
+        "sr": 0.2,
+        "spl": 0.1262,
+        "distance_error": 9.97,
+        "path_length": 895.29,
+        "decision_ms": 0.407
+      },
+      "memory": {
+        "n": 20,
+        "success": 3,
+        "sr": 0.15,
+        "spl": 0.0999,
+        "distance_error": 136.06,
+        "path_length": 103.55,
+        "decision_ms": 0.409
+      },
+      "full": {
+        "n": 20,
+        "success": 20,
+        "sr": 1.0,
+        "spl": 0.6947,
+        "distance_error": 4.77,
+        "path_length": 255.33,
+        "decision_ms": 0.417
+      }
+    },
+    "altitude": {
+      "visual": {
+        "n": 20,
+        "success": 4,
+        "sr": 0.2,
+        "spl": 0.1705,
+        "distance_error": 144.58,
+        "path_length": 122.91,
+        "decision_ms": 2.115
+      },
+      "spatial": {
+        "n": 20,
+        "success": 20,
+        "sr": 1.0,
+        "spl": 0.6627,
+        "distance_error": 3.11,
+        "path_length": 294.39,
+        "decision_ms": 2.109
+      },
+      "memory": {
+        "n": 20,
+        "success": 4,
+        "sr": 0.2,
+        "spl": 0.1755,
+        "distance_error": 145.21,
+        "path_length": 122.06,
+        "decision_ms": 2.101
+      },
+      "full": {
+        "n": 20,
+        "success": 20,
+        "sr": 1.0,
+        "spl": 0.668,
+        "distance_error": 3.74,
+        "path_length": 293.62,
+        "decision_ms": 2.113
+      }
+    }
+  },
+  "paired_bootstrap": {
+    "n_pairs": 80,
+    "delta_sr": 0.6125,
+    "sr_ci95": [
+      0.5,
+      0.725
+    ],
+    "delta_spl": 0.4227,
+    "spl_ci95": [
+      0.3372,
+      0.5083
+    ],
+    "note": "Exploratory paired bootstrap on same synthetic scene seeds; not generalization evidence."
+  }
+}

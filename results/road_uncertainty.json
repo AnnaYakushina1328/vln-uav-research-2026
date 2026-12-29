@@ -1,0 +1,36 @@
+{
+  "protocol": "10 independent scenes per challenge type; same seeds for every bias; only internal map road coordinate perturbed, rendered scene unchanged",
+  "bias_units": "synthetic map units, positive shift of estimated road coordinate",
+  "results": {
+    "0": {
+      "n": 30,
+      "success": 30,
+      "sr": 1.0,
+      "spl": 0.6587
+    },
+    "15": {
+      "n": 30,
+      "success": 29,
+      "sr": 0.9667,
+      "spl": 0.638
+    },
+    "30": {
+      "n": 30,
+      "success": 18,
+      "sr": 0.6,
+      "spl": 0.3887
+    },
+    "45": {
+      "n": 30,
+      "success": 15,
+      "sr": 0.5,
+      "spl": 0.3326
+    },
+    "60": {
+      "n": 30,
+      "success": 12,
+      "sr": 0.4,
+      "spl": 0.2636
+    }
+  }
+}
